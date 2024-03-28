@@ -1,7 +1,5 @@
 This is just a test to see if my idea works.
 
-# Console Launcher Customization Menu
-
 Welcome to the customization menu guide for Console Launcher. This document will help you navigate through various options available to personalize your launcher experience.
 
 ## Table of Contents
