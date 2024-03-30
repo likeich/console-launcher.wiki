@@ -1,6 +1,8 @@
 ### Summary
 
-This repository now hosts a database of themes you can apply from within your device! Starting in CL v112 Alpha 6, the theme menu is now located in the Customization menu. Before, themes were located in the Frontend menu and only worked for Retro Game Platforms, now they work with apps too!
+This repository now hosts a database of themes you can apply from within your device! Starting in CL v112 Alpha 5.6, the theme menu is now located in the Customization menu. Before, themes were located in the Frontend menu and only worked for Retro Game Platforms, now they work with apps too!
+
+<img src="https://github.com/likeich/console-launcher/assets/57882701/b30ca0ad-68ac-4fa8-b8e7-ff517405310d" width="500">
 
 ### Technical Overview
 
